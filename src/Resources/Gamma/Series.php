@@ -20,7 +20,7 @@ class Series extends Resource
      */
     public function list(array $filters = [], int $limit = 100, int $offset = 0): array
     {
-        $response = $this->httpClient->get('/markets', [
+        $response = $this->httpClient->get('/series', [
             'limit' => $limit,
             'offset' => $offset,
             ...$filters,
